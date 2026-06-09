@@ -173,19 +173,22 @@ body {
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 20px;
 }
+
 .card {
-  background: white; border-radius: var(--radius);
-  border: 1px solid var(--border);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: transform 0.2s, box-shadow 0.2s;
-  display: flex; flex-direction: column;
+  position: relative; /* Asegura el contexto de posicionamiento */
 }
-.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
 .card-top {
-  padding: 20px 20px 0;
-  display: flex; justify-content: space-between; align-items: flex-start;
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  padding: 0 12px; /* Ajuste fino de espaciado */
 }
+
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
 .card-emoji { font-size: 2.2rem; line-height: 1; }
 .card-price {
   font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
@@ -383,4 +386,26 @@ body {
   .cards-grid { grid-template-columns: 1fr; }
   .quick-grid { grid-template-columns: 1fr; }
   .filter-group { gap: 6px; }
+}
+
+/* Contenedor de la imagen del restaurante */
+.card-img-wrap {
+  width: 100%;
+  height: 160px; /* Altura fija ideal para las tarjetas */
+  overflow: hidden;
+  background-color: #E5E7EB; /* Color de carga por si acaso */
+}
+
+/* Propiedades de la imagen para que se adapte perfectamente */
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recorta la imagen proporcionalmente sin deformarla */
+  object-position: center; /* Centra el encuadre de la foto */
+  transition: transform 0.3s ease; /* Efecto suave de zoom */
+}
+
+/* Efecto de micro-interacción (Añade muchísima calidad visual) */
+.card:hover .card-img {
+  transform: scale(1.05); /* Hace un pequeño zoom a la foto cuando pasas el mouse */
 }

@@ -46,6 +46,10 @@ function renderCards() {
       : '';
     return `
     <div class="card" id="card-${r.id}">
+      <div class="card-img-wrap">
+        <img src="${r.imagen}" alt="${r.nombre}" class="card-img" loading="lazy" />
+      </div>
+      
       <div class="card-top">
         <span class="card-emoji">${r.emoji}</span>
         <span class="card-price ${priceClass}">${r.precio} · ${r.rango}</span>

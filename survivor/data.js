@@ -1,9 +1,3 @@
-// =============================================
-//  SURVIVOR STUDENT GUIDE — Base de datos
-//  Equipo: Fabricio, Arturo, Victor, Jonathan
-//  Lugares reales - La Salle Bajío, León Gto.
-// =============================================
-
 const RESTAURANTES = [
   {
     id: 1,
@@ -15,6 +9,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 7:30–17:00",
     descripcion: "La cafetería clásica dentro del edificio de comunicación. Desayunos, comida corrida y antojitos todo el día.",
+    imagen: "img/01_cafeteria_comunicacion.jpg" // <-- Nueva propiedad
   },
   {
     id: 2,
@@ -26,6 +21,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 8:00–18:00",
     descripcion: "Cafetería acogedora con ambiente tranquilo. Ideal para estudiar entre clases con un buen café.",
+    imagen: "img/02_cafe_de_las_tardes.jpg"
   },
   {
     id: 3,
@@ -37,6 +33,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 8:00–15:00",
     descripcion: "Las quesadillas más populares del campus. Rellenos variados, tortilla hecha al momento. Fila garantizada a mediodía.",
+    imagen: "img/03_quesadillas_al_cono.jpg"
   },
   {
     id: 4,
@@ -48,6 +45,7 @@ const RESTAURANTES = [
     distancia: "Cerca del campus",
     horario: "Lun–Sáb 7:00–20:00",
     descripcion: "Café artesanal con especialidad en tés y bebidas de temporada. Buena vibra para trabajar en equipo.",
+    imagen: "img/04_leaf_and_brew.jpg"
   },
   {
     id: 5,
@@ -59,6 +57,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 7:00–16:00",
     descripcion: "Desayunos completos y comida corrida con el menú del día. Opciones económicas para no quebrarte en la semana.",
+    imagen: "img/05_cafeteria_centenario.jpg"
   },
   {
     id: 6,
@@ -70,6 +69,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 7:30–19:00 · Sáb 8:00–14:00",
     descripcion: "Cadena de café de especialidad dentro del campus. Lattes, americanos y frappés. El lugar para la reunión de equipo.",
+    imagen: "img/06_punta_del_cielo.jpg"
   },
   {
     id: 7,
@@ -81,6 +81,7 @@ const RESTAURANTES = [
     distancia: "Dentro del campus",
     horario: "Lun–Vie 10:00–18:00",
     descripcion: "Pizza por rebanada o entera dentro del campus. Con menú en pizarrón. La rebanada con todo es la favorita.",
+    imagen: "img/07_fraternos_pizzeria.jpg"
   },
   {
     id: 8,
@@ -92,18 +93,20 @@ const RESTAURANTES = [
     distancia: "A pie del campus",
     horario: "Lun–Dom 6:00–23:00",
     descripcion: "El clásico de emergencia. Sandwiches, snacks, café Andatti y lo que necesites a cualquier hora.",
+    imagen: "img/08_oxxo.jpg"
   },
   {
     id: 9,
     nombre: "El Rincón de la Booba",
     tipo: "corrida",
     emoji: "🥘",
-    precio: "$",
-    rango: "$30–$60",
-    distancia: "Dentro del campus",
-    horario: "Lun–Vie 9:00–16:00",
-    descripcion: "El rincón con más fila del campus. Siempre lleno porque la comida es buena y el precio no duele.",
-  },
+    precio: "$$",
+    rango: "$45–$90",
+    distancia: "A pie del campus",
+    horario: "Lun–Vie 9:00–17:00",
+    descripcion: "Antojitos y comida corrida casera con sazón de hogar muy cerca de la entrada principal.",
+    imagen: "img/09_rincon_de_la_booba.jpg"
+  }
 ];
 
 // Reseñas iniciales de ejemplo
